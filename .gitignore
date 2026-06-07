@@ -1,0 +1,16 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+.env
+
+# Data & outputs (regenerated; not source)
+data/
+reports/
+
+# OS
+.DS_Store
